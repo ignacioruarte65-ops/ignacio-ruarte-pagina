@@ -1,0 +1,41 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(236, 8, 8);
+    color:rgb(247, 247, 247);
+    line-height:1.6;
+}
+
+/* HEADER */
+header {
+    background-color: rgb(0, 0, 0);
+    color: antiquewhite;
+    padding: 15px;
+
+    /* ACTIVIDADES FLEXBOX: Convierte al header en un contenido flex*/
+    display: flex;
+
+    /*CENTRADO VERTICAL: Alinea la imagen, el titulo y el menu al centroverticalmente*/
+    align-items: center;
+    
+    /*DISTRIBUCION HORIZONTAL: separa los elementos dejando el mismo espacio entre ellos*/
+    justify-content: space-between;
+}
+
+    main{
+        margin-left: 100px;
+        margin-right: 100px;
+}
+section{
+    background-color: rgb(168, 12, 12)
+}
+
+#galeria{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.imagen-galeria{
+    width: 100%;
+    
+}
